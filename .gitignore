@@ -1,0 +1,36 @@
+# 依赖
+node_modules/
+package-lock.json
+yarn.lock
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 运行时数据
+*.pid
+*.seed
+*.pid.lock
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本地视频文件（太大，不上传）
+*.mp4
+*.webm
+*.mov
+
+# 临时文件
+.cache/
+dist/
+build/
