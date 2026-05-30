@@ -1,0 +1,23 @@
+{
+  "name": "loot-transparent-curtain",
+  "version": "1.0.0",
+  "description": "用Loot做透明幕布的手势交互 - 拖动鼠标打开幕布查看背后的视频",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "loot",
+    "transparent-curtain",
+    "gesture-interaction",
+    "canvas",
+    "video"
+  ],
+  "author": "weweaq",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weweaq/loot-transparent-curtain.git"
+  }
+}

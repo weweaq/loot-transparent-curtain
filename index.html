@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loot 透明幕布 - 手势交互视频展示</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 视频背景层 -->
+        <div class="video-container">
+            <video id="backgroundVideo" autoplay muted loop>
+                <source src="https://example.com/default-ocean.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 透明幕布层 -->
+        <canvas id="curtainCanvas" class="curtain-canvas"></canvas>
+
+        <!-- 控制面板 -->
+        <div class="control-panel">
+            <div class="control-group">
+                <h3>视频上传</h3>
+                <input type="file" id="videoUpload" accept="video/*" class="video-input">
+                <p id="uploadStatus" class="status-text">拖动屏幕打开幕布</p>
+            </div>
+
+            <div class="control-group">
+                <h3>交互模式</h3>
+                <div class="mode-buttons">
+                    <button class="mode-btn active" data-mode="slide">滑动</button>
+                    <button class="mode-btn" data-mode="circle">圆形</button>
+                    <button class="mode-btn" data-mode="brush">画笔</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>透明度调节</h3>
+                <input type="range" id="opacitySlider" min="0" max="100" value="30" class="slider">
+                <span id="opacityValue">30%</span>
+            </div>
+
+            <div class="control-group">
+                <button id="resetBtn" class="reset-btn">重置</button>
+            </div>
+        </div>
+
+        <!-- 帮助提示 -->
+        <div class="help-text">
+            <p>💡 拖动鼠标或手指打开幕布，查看背后的视频</p>
+        </div>
+    </div>
+
+    <script src="js/gesture.js"></script>
+    <script src="js/curtain.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
